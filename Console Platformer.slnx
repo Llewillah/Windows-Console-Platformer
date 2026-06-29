@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Console Platformer/Console Platformer.vcxproj" Id="a91a5059-6319-483f-8c32-039d35120018" />
+</Solution>
